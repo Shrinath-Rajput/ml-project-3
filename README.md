@@ -75,6 +75,6 @@ Great combination of Machine Learning + NLP + Streamlit Deployment
 Developed By
 Shrinath Rajput
 AI & ML Enthusiast | Python Developer
-LinkedIn
-GitHub: 
+LinkedIn:https://www.linkedin.com/in/shrinath-rajput-91b437253/
+GitHub: https://github.com/Shrinath-Rajput/ml-project-3
 
